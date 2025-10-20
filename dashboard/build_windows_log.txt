@@ -1,0 +1,338 @@
+[ +320 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[ +112 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +46 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +11 ms] Skipping pub get: version match.
+[ +202 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +85 ms] Generating C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[  +10 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[  +10 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +4 ms] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.swift because it is up-to-date.
+[ +197 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[  +86 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ] [
+             {
+               "instanceId": "db946847",
+               "installDate": "2025-10-07T02:05:55Z",
+               "installationName": "VisualStudio/17.14.16+36518.9",
+               "installationPath": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community",
+               "installationVersion": "17.14.36518.9",
+               "productId": "Microsoft.VisualStudio.Product.Community",
+               "productPath": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe",
+               "state": 4294967295,
+               "isComplete": true,
+               "isLaunchable": true,
+               "isPrerelease": false,
+               "isRebootRequired": false,
+               "displayName": "Visual Studio Community 2022",
+               "description": "Powerful IDE, free for students, open-source contributors, and individuals",
+               "channelId": "VisualStudio.17.Release",
+               "channelUri": "https://aka.ms/vs/17/release/channel",
+               "enginePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\resources\\app\\ServiceHub\\Services\\Microsoft.VisualStudio.Setup.Service",
+               "installedChannelId": "VisualStudio.17.Release",
+               "installedChannelUri": "https://aka.ms/vs/17/release/channel",
+               "releaseNotes": "https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-v17.14#17.14.16",
+               "resolvedInstallationPath": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community",
+               "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=661288",
+               "updateDate": "2025-10-07T02:05:55.2340144Z",
+               "catalog": {
+                 "buildBranch": "d17.14",
+                 "buildVersion": "17.14.36518.9",
+                 "id": "VisualStudio/17.14.16+36518.9",
+                 "localBuild": "build-lab",
+                 "manifestName": "VisualStudio",
+                 "manifestType": "installer",
+                 "productDisplayVersion": "17.14.16",
+                 "productLine": "Dev17",
+                 "productLineVersion": "2022",
+                 "productMilestone": "RTW",
+                 "productMilestoneIsPreRelease": "False",
+                 "productName": "Visual Studio",
+                 "productPatchVersion": "16",
+                 "productPreReleaseMilestoneSuffix": "1.0",
+                 "productSemanticVersion": "17.14.16+36518.9",
+                 "requiredEngineVersion": "3.14.2086.54749"
+               },
+               "properties": {
+                 "campaignId": "2029:a360e02e6d2849918e7c01e275612dc0",
+                 "canceled": "0",
+                 "channelManifestId": "VisualStudio.17.Release/17.14.16+36518.9",
+                 "includeRecommended": "1",
+                 "nickname": "",
+                 "setupEngineFilePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe"
+               }
+             }
+           ]
+[   +9 ms] Building Windows application...
+[  +25 ms] executing: C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -S C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\windows -B C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64 -G Visual Studio 17 2022 -A x64 -DFLUTTER_TARGET_PLATFORM=windows-x64
+[ +176 ms] -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+[+2535 ms] -- The CXX compiler identification is MSVC 19.44.35217.0
+[ +144 ms] -- Detecting CXX compiler ABI info
+[+1805 ms] -- Detecting CXX compiler ABI info - done
+[ +116 ms] -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+[   +1 ms] -- Detecting CXX compile features
+[   +1 ms] -- Detecting CXX compile features - done
+[  +72 ms] -- Configuring done (4.8s)
+[ +154 ms] -- Generating done (0.1s)
+[  +78 ms] -- Build files have been written to: C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/build/windows/x64
+[  +22 ms] executing: C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe --build C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64 --config Release --target INSTALL --verbose
+[ +115 ms] Change Dir: 'C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/build/windows/x64'
+[        ] Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" INSTALL.vcxproj /p:Configuration=Release /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+[ +149 ms] Versión de MSBuild 17.14.23+b0019275e para .NET Framework
+[  +94 ms] Compilación iniciada a las 19/10/2025 07:51:49 p. m..
+[ +317 ms] Proyecto "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\INSTALL.vcxproj" en nodo 1 (destinos predeterminados).
+[        ] El proyecto "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\INSTALL.vcxproj" (1) está compilando "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\ZERO_CHECK.vcxproj" (2) en el nodo 1 (destinos predeterminados).
+[        ] PrepareForBuild:
+[        ]   Creando directorio "x64\Release\ZERO_CHECK\".
+[  +10 ms]   La salida estructurada está habilitada. El formato del diagnóstico del compilador reflejará la jerarquía de errores. Consulte https://aka.ms/cpp/structured-output para obtener más detalles.
+[        ]   Creando directorio "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\".
+[   +3 ms] InitializeBuildStatus:
+[        ]   Se creará "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild" porque se especificó "AlwaysCreate".
+[        ]   Aplicando tarea Touch a "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+[ +101 ms] CustomBuild:
+[        ]   1>Checking Build System
+[ +136 ms] FinalizeBuildStatus:
+[        ]   Se eliminará el archivo "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+[        ]   Aplicando tarea Touch a "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\ZERO_CHECK.lastbuildstate".
+[   +1 ms] Compilación del proyecto terminada "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\ZERO_CHECK.vcxproj" (destinos predeterminados).
+[ +128 ms] El proyecto "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\INSTALL.vcxproj" (1) está compilando "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\ALL_BUILD.vcxproj" (3) en el nodo 1 (destinos predeterminados).
+[        ] El proyecto "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\ALL_BUILD.vcxproj" (3) está compilando "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\runner\dashboard.vcxproj" (4) en el nodo 1 (destinos predeterminados).
+[        ] El proyecto "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\runner\dashboard.vcxproj" (4) está compilando "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj" (5) en el nodo 1 (destinos predeterminados).
+[        ] PrepareForBuild:
+[        ]   Creando directorio "x64\Release\flutter_assemble\".
+[   +4 ms]   La salida estructurada está habilitada. El formato del diagnóstico del compilador reflejará la jerarquía de errores. Consulte https://aka.ms/cpp/structured-output para obtener más detalles.
+[        ]   Creando directorio "x64\Release\flutter_assemble\flutter_assemble.tlog\".
+[   +3 ms] InitializeBuildStatus:
+[        ]   Se creará "x64\Release\flutter_assemble\flutter_assemble.tlog\unsuccessfulbuild" porque se especificó "AlwaysCreate".
+[        ]   Aplicando tarea Touch a "x64\Release\flutter_assemble\flutter_assemble.tlog\unsuccessfulbuild".
+[   +2 ms] ComputeCustomBuildOutput:
+[        ]   Creando directorio "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\windows\flutter\ephemeral\cpp_client_wrapper\".
+[   +3 ms] CustomBuild:
+[        ]   'La compilación de "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\CMakeFiles\b80dd892859ef18d2be11d4ea0e439fa\flutter_assemble.rule" depende de "C:\USERS\SANTI\ONEDRIVE\ESCRITORIO\DESARROLLO_MOVILI\DISEÑO_DASHBOARD\DASHBOARD\WINDOWS\FLUTTER\EPHEMERAL\FLUTTER_WINDOWS.DLL", que se genera por la compilación de "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\CMakeFiles\ca50357cfb847980d4bd2667bfaf5188\flutter_windows.dll.rule". Los elementos no se pueden compilar en paralelo.'
+[ +130 ms]   Generating C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/flutter_windows.dll, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/flutter_export.h, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/flutter_windows.h, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/flutter_messenger.h, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/flutter_plugin_registrar.h, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/flutter_texture_registrar.h, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/cpp_client_wrapper/core_implementations.cc, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/cpp_client_wrapper/standard_codec.cc, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/cpp_client_wrapper/plugin_registrar.cc, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/cpp_client_wrapper/flutter_engine.cc, C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Diseño_dashboard/dashboard/windows/flutter/ephemeral/cpp_client_wrapper/flutter_view_controller.cc, _phony_
+[+1939 ms]   [ +274 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +6 ms]   [  +18 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +3 ms]   [   +3 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +61 ms]   [  +61 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[   +1 ms]   [   +1 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +44 ms]   [  +45 ms] Initializing file store
+[  +42 ms]   [  +41 ms] Skipping target: gen_localizations
+[   +8 ms]   [   +5 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\package_config.json}
+[   +1 ms]   [   +3 ms] dart_build: Starting due to {}
+[   +1 ms]   [   +2 ms] unpack_windows: Starting due to {}
+[ +848 ms]   [ +843 ms] unpack_windows: Complete
+[+4080 ms]   [+4085 ms] No packages with native assets. Skipping native assets compilation.
+[   +3 ms]   [   +3 ms] dart_build: Complete
+[  +30 ms]   [  +30 ms] install_code_assets: Starting due to {}
+[   +4 ms]   [   +4 ms] Writing native assets json to file:///C:/Users/santi/OneDrive/Escritorio/Desarrollo_movilI/Dise%C3%B1o_dashboard/dashboard/.dart_tool/flutter_build/77f70d9034d4aa2e25abd36bebe12398/native_assets.json.
+[   +5 ms]   [   +5 ms] Writing C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\native_assets.json done.
+[   +2 ms]   [   +2 ms] install_code_assets: Complete
+[ +122 ms]   [ +122 ms] gen_dart_plugin_registrant: Complete
+[   +2 ms]   [   +3 ms] kernel_snapshot_program: Starting due to {}
+[  +12 ms]   [  +12 ms] C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk_product/ --target=flutter --no-print-incremental-dependencies -DFLUTTER_VERSION=3.35.3 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=a402d9a437 -DFLUTTER_ENGINE_REVISION=ddf47dd3ff -DFLUTTER_DART_VERSION=3.9.2 -Ddart.vm.profile=false -Ddart.vm.product=true --delete-tostring-package-uri=dart:ui --delete-tostring-package-uri=package:flutter --aot --tfa --target-os windows --packages C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\package_config.json --output-dill C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.dill --depfile C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\kernel_snapshot_program.d --verbosity=error package:dashboard/main.dart
+[+11352 ms]   [+11352 ms] kernel_snapshot_program: Complete
+[ +561 ms]   [ +561 ms] aot_elf_release: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\packages\flutter_tools\lib\src\build_system\targets\common.dart,C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.dill,C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\engine.stamp,C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\engine.stamp,C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\engine.stamp, InvalidatedReasonKind.outputSetAddition: The following outputs were added to the output set: C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.so}
+[   +6 ms]   [   +7 ms] targetingApplePlatform = false
+[        ]   [        ] extractAppleDebugSymbols = true
+[        ]   [        ] Will strip AOT snapshot during build.
+[   +1 ms]   [   +1 ms] executing: C:\Users\santi\OneDrive\Documentos\sdk\flutter_windows_3.35.3-stable\flutter\bin\cache\artifacts\engine\windows-x64-release\gen_snapshot --deterministic --snapshot_kind=app-aot-elf --elf=C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.so --strip C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise├▒o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.dill
+[ +318 ms] CUSTOMBUILD : [ +303 ms] error : Unable to read file: C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise´┐¢o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.dill [C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]   [   +1 ms] Persisting file store
+[        ]   [   +3 ms] Dart snapshot generator failed with exit code 255
+[   +3 ms]   [  +14 ms] Done persisting file store
+[  +17 ms]   [  +17 ms] Target aot_elf_release failed: Exception: AOT snapshotter exited with code 255
+[   +1 ms]              #0      AotElfBase.build (package:flutter_tools/src/build_system/targets/common.dart:382:7)
+[        ]              <asynchronous suspension>
+[        ]              #1      _BuildInstance._invokeInternal (package:flutter_tools/src/build_system/build_system.dart:873:9)
+[        ]              <asynchronous suspension>
+[        ]              #2      Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+[        ]              <asynchronous suspension>
+[        ]              #3      _BuildInstance.invokeTarget (package:flutter_tools/src/build_system/build_system.dart:811:32)
+[        ]              <asynchronous suspension>
+[        ]              #4      Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+[        ]              <asynchronous suspension>
+[        ]              #5      _BuildInstance.invokeTarget (package:flutter_tools/src/build_system/build_system.dart:811:32)
+[        ]              <asynchronous suspension>
+[        ]              #6      FlutterBuildSystem.build (package:flutter_tools/src/build_system/build_system.dart:631:16)
+[        ]              <asynchronous suspension>
+[        ]              #7      AssembleCommand.runCommand (package:flutter_tools/src/commands/assemble.dart:346:32)
+[        ]              <asynchronous suspension>
+[        ]              #8      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1581:27)
+[        ]              <asynchronous suspension>
+[        ]              #9      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #10     CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+[        ]              <asynchronous suspension>
+[        ]              #11     FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:503:9)
+[        ]              <asynchronous suspension>
+[        ]              #12     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #13     FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:438:5)
+[        ]              <asynchronous suspension>
+[        ]              #14     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:98:11)
+[        ]              <asynchronous suspension>
+[        ]              #15     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #16     main (package:flutter_tools/executable.dart:101:3)
+[        ]              <asynchronous suspension>
+[   +9 ms]   [  +14 ms] "flutter assemble" took 17,565ms.
+[ +118 ms]   [ +117 ms] 
+[        ]              #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+[        ]              #1      AssembleCommand.runCommand (package:flutter_tools/src/commands/assemble.dart:364:7)
+[        ]              <asynchronous suspension>
+[        ]              #2      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1581:27)
+[        ]              <asynchronous suspension>
+[        ]              #3      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #4      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+[        ]              <asynchronous suspension>
+[        ]              #5      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:503:9)
+[        ]              <asynchronous suspension>
+[        ]              #6      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #7      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:438:5)
+[        ]              <asynchronous suspension>
+[        ]              #8      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:98:11)
+[        ]              <asynchronous suspension>
+[        ]              #9      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+[        ]              <asynchronous suspension>
+[        ]              #10     main (package:flutter_tools/executable.dart:101:3)
+[        ]              <asynchronous suspension>
+[        ]   [        ] Running 1 shutdown hook
+[        ]   [   +2 ms] Shutdown hooks complete
+[ +175 ms]   [ +178 ms] exiting with code 1
+[   +2 ms] Compilación del proyecto terminada "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj" (destinos predeterminados) -- ERROR.
+[        ] Compilación del proyecto terminada "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\runner\dashboard.vcxproj" (destinos predeterminados) -- ERROR.
+[  +49 ms] Compilación del proyecto terminada "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\ALL_BUILD.vcxproj" (destinos predeterminados) -- ERROR.
+[        ] Compilación del proyecto terminada "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\INSTALL.vcxproj" (destinos predeterminados) -- ERROR.
+[   +6 ms] ERROR al compilar.
+[   +1 ms] "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\INSTALL.vcxproj" (destino predeterminado) (1) ->
+[        ] "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\ALL_BUILD.vcxproj" (destino predeterminado) (3) ->
+[        ] "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\runner\dashboard.vcxproj" (destino predeterminado) (4) ->
+[        ] "C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj" (destino predeterminado) (5) ->
+[        ] (CustomBuild destino) -> 
+[        ]   CUSTOMBUILD : [ +303 ms] error : Unable to read file: C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Dise´┐¢o_dashboard\dashboard\.dart_tool\flutter_build\77f70d9034d4aa2e25abd36bebe12398\app.dill [C:\Users\santi\OneDrive\Escritorio\Desarrollo_movilI\Diseño_dashboard\dashboard\build\windows\x64\flutter\flutter_assemble.vcxproj]
+[        ]     0 Advertencia(s)
+[        ]     2 Errores
+[        ] Tiempo transcurrido 00:00:20.82
+[  +46 ms] Building Windows application... (completed in 26.4s)
+[        ] "flutter windows" took 27,073ms.
+[        ] Running 1 shutdown hook
+[   +2 ms] Shutdown hooks complete
+[ +202 ms] exiting with code 1
